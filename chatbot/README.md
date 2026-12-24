@@ -43,7 +43,7 @@ with open("chatbot/system-prompt.md", "r") as f:
     system_prompt = f.read()
 
 message = client.messages.create(
-    model="claude-sonnet-4-20250514",
+    model="claude-sonnet-5-6",
     max_tokens=4096,
     system=system_prompt,
     messages=[
@@ -53,6 +53,8 @@ message = client.messages.create(
 ```
 
 3. For richer responses, you can also upload module and reference files as context in the conversation or use the files API for retrieval.
+
+Anthropic retires model ids over time, and a call to a retired model fails with a "not found" error. If that happens, replace the `model` value with a current id from Anthropic's documentation.
 
 ### Option 3: Other AI Platforms
 

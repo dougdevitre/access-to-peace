@@ -4,6 +4,11 @@ All notable changes to Access To Peace are documented here.
 
 ## [Unreleased]
 
+### Fixed
+- **Chatbot API example** — `chatbot/README.md` named a model that Anthropic
+  retired on 2026-06-15, so the example failed as written. It now names
+  `claude-sonnet-5-6`, and says what to do when a model id is retired.
+
 ---
 
 ## 2026-04-10
